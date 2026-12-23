@@ -1,0 +1,30 @@
+name: Bug 反馈
+description: 反馈 AppUploader Local 使用过程中遇到的问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      placeholder: 例如 v1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请勿粘贴任何 .p8 私钥、.p12 密码或包含私钥的 JSON 内容！
+      placeholder: 1. 打开 ...\n2. 点击 ...\n3. 出现报错 ...
+    validations:
+      required: true

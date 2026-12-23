@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AppUploader Local — 免费本地隐私优先的 Apple 开发者桌面工具</title>
+    <meta
+      name="description"
+      content="AppUploader Local 是一款免费、零环境依赖、本地隐私优先的 Apple 开发者桌面工具，支持证书/描述文件管理、局域网获取 UDID 与 TestFlight IPA 分片直传。"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav__inner container">
+        <a class="brand" href="#top">
+          <img src="./icon.png" alt="AppUploader Local" class="brand__icon" />
+          <span class="brand__name">AppUploader Local</span>
+          <span class="brand__badge">v1.0.0</span>
+        </a>
+        <nav class="nav__links">
+          <a href="#features">核心功能</a>
+          <a href="#privacy">隐私承诺</a>
+          <a href="#download">下载与校验</a>
+          <a href="https://github.com/Programmeryong/appuploader-local-public/issues" target="_blank" rel="noopener noreferrer">问题反馈</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <div class="hero__pill">
+          <span class="dot"></span>
+          零第三方服务器 · 100% 直连 Apple 官方 API
+        </div>
+        <h1>
+          免环境的 Apple 开发者<br />
+          <span class="grad">本地隐私工作台</span>
+        </h1>
+        <p class="hero__desc">
+          无需 Go、OpenSSL 或 Mac 电脑。API 密钥、证书私钥与 IPA 安装包全程留在你的本机磁盘，支持 TestFlight 分片校验直传与团队加密 JSON 交接。
+        </p>
+        <div class="hero__actions">
+          <a
+            class="btn btn--primary"
+            href="https://github.com/Programmeryong/appuploader-local-public/releases/latest"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            下载 Windows 版 (x64)
+          </a>
+          <a
+            class="btn btn--ghost"
+            href="https://github.com/Programmeryong/appuploader-local-public/blob/main/CHANGELOG.md"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            查看更新日志
+          </a>
+        </div>
+        <p class="hero__note">
+          免费闭源分发 · 非 Apple Inc. 官方产品 · 仅授权合法开发用途
+        </p>
+      </section>
+
+      <section id="features" class="section container">
+        <h2 class="section__title">核心能力</h2>
+        <p class="section__sub">覆盖 iOS 开发、签名、打包与 TestFlight 提交日常全流程</p>
+        <div class="grid">
+          <div class="card">
+            <div class="card__tag">AUTH · JWT ES256</div>
+            <h3>API 密钥与多账号</h3>
+            <p>支持多套 Issuer ID / Key ID / .p8 私钥秒级切换、连通性测试与 <code>links.next</code> 全量分页。</p>
+          </div>
+          <div class="card">
+            <div class="card__tag">CERT · PKCS#12</div>
+            <h3>证书 / CSR / .p12 管理</h3>
+            <p>纯 JS 引擎本地生成 RSA-2048 密钥对与 CSR，无 OpenSSL 也能导出兼容 Xcode 与 HBuilderX 的 Legacy 3DES .p12。</p>
+          </div>
+          <div class="card">
+            <div class="card__tag">PROVISIONING</div>
+            <h3>描述文件与 Bundle ID</h3>
+            <p>一站式创建、浏览、下载与吊销 Provisioning Profiles 及 App IDs，全部状态中文清晰映射。</p>
+          </div>
+          <div class="card">
+            <div class="card__tag">IPA · DIRECT PUT</div>
+            <h3>TestFlight 直传与日志</h3>
+            <p>本地预检 Bundle ID、描述文件过期与调试标记；分片 MD5 校验、重试、随时取消、实时进度与提交历史记录。</p>
+          </div>
+          <div class="card">
+            <div class="card__tag">LAN · NO CLOUD</div>
+            <h3>局域网扫码获取 UDID</h3>
+            <p>内置临时局域网 HTTP 服务，手机同 Wi-Fi 扫码安装临时描述文件，UDID 直传本机并一键填入。</p>
+          </div>
+          <div class="card">
+            <div class="card__tag">TEAM HANDOFF</div>
+            <h3>加密 JSON 团队交接</h3>
+            <p>支持 <code>scrypt + AES-256-GCM</code> 口令加密导出与导入冲突预览，人员交接安全可靠。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy" class="section container">
+        <div class="privacy-box">
+          <h2>隐私与安全承诺</h2>
+          <ul>
+            <li><strong>无任何后端业务服务器</strong>：不收集、不统计、不上传你的密钥、证书、UDID 或 IPA 包。</li>
+            <li><strong>本机静态保护</strong>：数据仅保存在本机 <code>app_data.json</code>，支持系统 <code>safeStorage</code>（DPAPI / Keychain）透明加密与 5 份轮转快照。</li>
+            <li><strong>可验证完整性</strong>：每个正式版本均在仓库提供 <code>SHA256SUMS.txt</code>，下载后可本地核对哈希。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="download" class="section container">
+        <h2 class="section__title">校验与安装说明</h2>
+        <div class="code-card">
+          <div class="code-card__label">PowerShell 校验 SHA-256</div>
+          <pre><code>Get-FileHash ".\AppUploader Local-1.0.0-win-x64.exe" -Algorithm SHA256</code></pre>
+        </div>
+        <p class="hint">
+          提示：当前免费版本暂未购买 Windows 商业代码签名证书，首次运行时系统可能弹出 SmartScreen「未知发布者」提示。核对 SHA-256 与 GitHub 仓库一致后，点击「更多信息 → 仍要运行」即可。
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <strong>AppUploader Local</strong> · Copyright © 2026 <strong>泳猿</strong> ·
+          <a href="mailto:yongyuan261210@gmail.com">yongyuan261210@gmail.com</a>
+        </div>
+        <div class="footer__links">
+          <a href="https://github.com/Programmeryong/appuploader-local-public/blob/main/EULA.txt" target="_blank" rel="noopener noreferrer">用户协议与免责声明</a>
+          <a href="https://github.com/Programmeryong/appuploader-local-public/blob/main/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS</a>
+          <a href="https://github.com/Programmeryong/appuploader-local-public" target="_blank" rel="noopener noreferrer">GitHub 分发仓</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

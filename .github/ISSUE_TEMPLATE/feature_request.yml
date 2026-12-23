@@ -1,0 +1,12 @@
+name: 功能建议
+description: 为 AppUploader Local 提出改进或需求建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 需求描述
+      placeholder: 希望支持的功能或使用场景说明...
+    validations:
+      required: true

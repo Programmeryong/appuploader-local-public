@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.exe
+*.dmg
+*.zip
+*.blockmap
+*.p8
+*.p12
+*.mobileprovision
+*.ipa
+app_data.json
