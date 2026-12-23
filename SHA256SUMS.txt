@@ -1,1 +1,2 @@
-﻿73a1462df522c681465caadf2efe684f3a4752776e513aba624f0ed5da399143  App Store Connect-1.0.0-win-x64.exe
+﻿8f28e4f7518207c9a25a5bb4db09cb3efa2c08d52d38d00ad929c338ba123a01  AppUploader Local-1.0.0-win-x64-portable.exe
+5672b42d4ad8a2c7a553937d32a19aee50c32741a3ed7ea6dc7469a604c83d9d  AppUploader Local-1.0.0-win-x64-setup.exe

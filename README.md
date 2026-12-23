@@ -25,7 +25,7 @@
 请前往 [Releases 页面](https://github.com/Programmeryong/appuploader-local-public/releases/latest) 下载对应安装包，并使用本仓库的 [`SHA256SUMS.txt`](./SHA256SUMS.txt) 校验文件完整性：
 
 ```powershell
-Get-FileHash ".\AppUploader Local-1.0.0-win-x64.exe" -Algorithm SHA256
+Get-FileHash ".\AppUploader Local-1.0.0-win-x64-setup.exe" -Algorithm SHA256
 ```
 
 > **Windows SmartScreen 提示**：由于本工具免费分发且暂未购买商业代码签名证书，首次运行时 Windows 可能提示「未知发布者」，核对 SHA-256 一致后点击「更多信息 → 仍要运行」即可。
@@ -35,3 +35,4 @@ Get-FileHash ".\AppUploader Local-1.0.0-win-x64.exe" -Algorithm SHA256
 本仓库仅用于软件公开分发、更新日志、校验值与官方网站托管（**不含源码**）。安装与使用本软件即代表同意 [`EULA.txt`](./EULA.txt) 中的全部条款。
 
 文中涉及的 “Apple”、“App Store Connect”、“TestFlight”、“iOS”、“macOS” 均为 Apple Inc. 的注册商标。
+
