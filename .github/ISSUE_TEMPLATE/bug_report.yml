@@ -28,3 +28,4 @@ body:
       placeholder: 1. 打开 ...\n2. 点击 ...\n3. 出现报错 ...
     validations:
       required: true
+

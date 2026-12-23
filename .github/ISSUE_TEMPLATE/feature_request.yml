@@ -10,3 +10,4 @@ body:
       placeholder: 希望支持的功能或使用场景说明...
     validations:
       required: true
+
