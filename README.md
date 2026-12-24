@@ -18,14 +18,14 @@
   - API 密钥管理（多账号切换、连通性测试、`links.next` 全量分页）
   - Bundle ID、证书（RSA-2048 CSR / `.p12` / PEM）、描述文件、设备管理（含局域网扫码获取 UDID）
   - TestFlight IPA 本地预检（Bundle ID 匹配、描述文件过期与调试标记检测）、分片 MD5 校验直传、失败重试、取消上传、Apple 状态查询与本地提交日志
-  - 内置图文教程与中文状态/类型标签映射
+  - 内置图文教程、中英文双语界面（`中 / EN` 热切换）及友好状态/类型标签映射
 
 ## 下载与校验
 
 请前往 [Releases 页面](https://github.com/Programmeryong/appuploader-local-public/releases/latest) 下载对应安装包，并使用本仓库的 [`SHA256SUMS.txt`](./SHA256SUMS.txt) 校验文件完整性：
 
 ```powershell
-Get-FileHash ".\AppUploader Local-1.0.0-win-x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\AppUploader Local-1.1.0-win-x64-setup.exe" -Algorithm SHA256
 ```
 
 > **Windows SmartScreen 提示**：由于本工具免费分发且暂未购买商业代码签名证书，首次运行时 Windows 可能提示「未知发布者」，核对 SHA-256 一致后点击「更多信息 → 仍要运行」即可。

@@ -1,2 +1,2 @@
-﻿8f28e4f7518207c9a25a5bb4db09cb3efa2c08d52d38d00ad929c338ba123a01  AppUploader Local-1.0.0-win-x64-portable.exe
-5672b42d4ad8a2c7a553937d32a19aee50c32741a3ed7ea6dc7469a604c83d9d  AppUploader Local-1.0.0-win-x64-setup.exe
+7a4bdf3b03c571df2525cab3cad11af2d47dfe84aa494e0392a9a225166a5a15  AppUploader Local-1.1.0-win-x64-portable.exe
+b939669006c5f5fa7b84601d460c1316c17615ddb8a937479beab3d48262123c  AppUploader Local-1.1.0-win-x64-setup.exe
