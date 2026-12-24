@@ -30,7 +30,7 @@
 Get-FileHash ".\AppUploader Local-1.1.1-win-x64-setup.exe" -Algorithm SHA256
 ```
 
-> **Windows SmartScreen 提示**：由于本工具免费分发且暂未购买商业代码签名证书，首次运行时 Windows 可能提示「未知发布者」，核对 SHA-256 一致后点击「更多信息 → 仍要运行」即可。
+> **仅针对 GitHub 直下 `.exe`**：由于独立安装包暂未购买商业代码签名证书，首次运行时 Windows SmartScreen 可能提示「未知发布者」，核对上方 SHA-256 一致后点击「更多信息 → 仍要运行」即可。**Microsoft Store 商店版自带微软官方签名，不会出现该提示。**
 
 ## 许可与声明
 

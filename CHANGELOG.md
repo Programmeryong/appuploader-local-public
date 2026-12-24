@@ -10,6 +10,8 @@
 - **导出 `.p12` 可选挂载 WWDR 中间证书链**：证书菜单新增「附带 WWDR 证书链...」入口，便于兼容对证书链完整性敏感的打包工具。
 - **TestFlight IPA 深度预检**：新增 `MinimumOSVersion`、`PrivacyInfo.xcprivacy` 隐私清单、`AppIcon` 图标资源、内嵌描述文件即将过期/非 App Store 类型告警，以及线上 `CFBundleVersion` 构建号查重。
 - **桌面原生交互**：TestFlight 上传区支持真实拖入 `.ipa` 文件触发预检；上传完成或失败时发送双语系统原生通知（点击可唤回主窗口）。
+- **体积大幅瘦身**：移除重复打包的前端依赖（`app.asar` `168.25 MB` → `8.39 MB`），精简 Chromium 语言包为 `zh-CN` / `en-US`（`41.58 MB` → `0.97 MB`），安装版与解压占用显著降低。
+- **安装渠道优化**：明确区分 Microsoft Store 官方签名版（推荐，无 SmartScreen 警告、自动更新）与 GitHub 直下 `.exe` 版（可选，含便携版与 SHA-256 校验）。
 
 ## v1.1.0 (2026-12-24)
 

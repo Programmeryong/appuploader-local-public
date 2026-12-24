@@ -55,15 +55,27 @@
         <p class="hero__desc" data-i18n="hero.desc">
           无需 Go、OpenSSL 或 Mac 电脑。API 密钥、证书私钥与 IPA 安装包全程留在你的本机磁盘，支持 TestFlight 分片校验直传与团队加密 JSON 交接。
         </p>
+        <div class="hero__store">
+          <span class="hero__store-tag" data-i18n="hero.storeTag">推荐 · 微软官方签名 · 无 SmartScreen 警告</span>
+          <ms-store-badge
+            productid="9p93d2zx6dpf"
+            productname="AppUploader Local"
+            window-mode="direct"
+            theme="auto"
+            size="large"
+            language="zh-cn"
+            animation="on">
+          </ms-store-badge>
+        </div>
         <div class="hero__actions">
           <a
-            class="btn btn--primary"
+            class="btn btn--ghost"
             href="https://github.com/Programmeryong/appuploader-local-public/releases/latest"
             target="_blank"
             rel="noopener noreferrer"
             data-i18n="hero.ctaDownload"
           >
-            下载 Windows 版 (x64)
+            GitHub 直接下载 (.exe)
           </a>
           <a
             class="btn btn--ghost"
@@ -74,17 +86,6 @@
           >
             查看更新日志
           </a>
-        </div>
-        <div class="hero__store">
-          <ms-store-badge
-            productid="9p93d2zx6dpf"
-            productname="AppUploader Local"
-            window-mode="direct"
-            theme="auto"
-            size="large"
-            language="zh-cn"
-            animation="on">
-          </ms-store-badge>
         </div>
         <p class="hero__note" data-i18n="hero.note">
           免费闭源分发 · 非 Apple Inc. 官方产品 · 仅授权合法开发用途
@@ -165,14 +166,54 @@
       </section>
 
       <section id="download" class="section container">
-        <h2 class="section__title" data-i18n="download.title">校验与安装说明</h2>
-        <div class="code-card">
-          <div class="code-card__label" data-i18n="download.label">PowerShell 校验 SHA-256</div>
-          <pre><code>Get-FileHash ".\AppUploader Local-1.1.1-win-x64-setup.exe" -Algorithm SHA256</code></pre>
-        </div>
-        <p class="hint" data-i18n="download.hint">
-          提示：当前免费版本暂未购买 Windows 商业代码签名证书，首次运行时系统可能弹出 SmartScreen「未知发布者」提示。核对 SHA-256 与 GitHub 仓库一致后，点击「更多信息 → 仍要运行」即可。
+        <h2 class="section__title" data-i18n="download.title">安装渠道与校验说明</h2>
+        <p class="section__sub" data-i18n="download.sub">
+          优先推荐 Microsoft Store 官方商店版，免警告、自动更新；如需便携版或离线安装包，可选 GitHub 直下。
         </p>
+        <div class="channel-grid">
+          <div class="channel-card channel-card--recommended">
+            <div class="channel-card__head">
+              <h3>Microsoft Store</h3>
+              <span class="channel-badge channel-badge--green" data-i18n="download.storeBadge">推荐 · 官方签名</span>
+            </div>
+            <ul>
+              <li data-i18n="download.storeLi1">自带微软商店签名，无「未知发布者」或 SmartScreen 警告。</li>
+              <li data-i18n="download.storeLi2">随系统自动推送版本更新，卸载干净无残留。</li>
+              <li data-i18n="download.storeLi3">功能与本地隐私原则与独立安装包完全一致。</li>
+            </ul>
+            <a
+              class="btn btn--primary"
+              href="https://apps.microsoft.com/detail/9p93d2zx6dpf"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="download.storeBtn"
+            >
+              前往 Microsoft Store 安装
+            </a>
+          </div>
+          <div class="channel-card">
+            <div class="channel-card__head">
+              <h3 data-i18n="download.ghTitle">GitHub 直接下载 (.exe)</h3>
+              <span class="channel-badge channel-badge--slate" data-i18n="download.ghBadge">可选 · 含便携版</span>
+            </div>
+            <div class="code-card">
+              <div class="code-card__label" data-i18n="download.label">PowerShell 校验 SHA-256</div>
+              <pre><code>Get-FileHash ".\AppUploader Local-1.1.1-win-x64-setup.exe" -Algorithm SHA256</code></pre>
+            </div>
+            <p class="channel-card__note" data-i18n="download.hint">
+              仅适用于 GitHub 直下 .exe：由于免费分发暂未购买商业 Windows 代码签名证书，首次运行可能弹出 SmartScreen「未知发布者」提示。核对 SHA-256 一致后点击「更多信息 → 仍要运行」即可。
+            </p>
+            <a
+              class="btn btn--ghost"
+              href="https://github.com/Programmeryong/appuploader-local-public/releases/latest"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="download.ghBtn"
+            >
+              前往 GitHub Releases
+            </a>
+          </div>
+        </div>
       </section>
     </main>
 
@@ -217,7 +258,8 @@
           'hero.title': '免环境的 Apple 开发者<br /><span class="grad">本地隐私工作台</span>',
           'hero.desc':
             '无需 Go、OpenSSL 或 Mac 电脑。API 密钥、证书私钥与 IPA 安装包全程留在你的本机磁盘，支持 TestFlight 分片校验直传与团队加密 JSON 交接。',
-          'hero.ctaDownload': '下载 Windows 版 (x64)',
+          'hero.storeTag': '推荐 · 微软官方签名 · 无 SmartScreen 警告',
+          'hero.ctaDownload': 'GitHub 直接下载 (.exe)',
           'hero.ctaChangelog': '查看更新日志',
           'hero.note': '免费闭源分发 · 非 Apple Inc. 官方产品 · 仅授权合法开发用途',
           'features.title': '核心能力',
@@ -248,10 +290,19 @@
           'privacy.li3':
             '<strong>可验证完整性</strong>：每个正式版本均在仓库提供 <code>SHA256SUMS.txt</code>，下载后可本地核对哈希。',
           'privacy.moreLink': '查看完整隐私政策与用户协议 →',
-          'download.title': '校验与安装说明',
+          'download.title': '安装渠道与校验说明',
+          'download.sub': '优先推荐 Microsoft Store 官方商店版，免警告、自动更新；如需便携版或离线安装包，可选 GitHub 直下。',
+          'download.storeBadge': '推荐 · 官方签名',
+          'download.storeLi1': '自带微软商店签名，无「未知发布者」或 SmartScreen 警告。',
+          'download.storeLi2': '随系统自动推送版本更新，卸载干净无残留。',
+          'download.storeLi3': '功能与本地隐私原则与独立安装包完全一致。',
+          'download.storeBtn': '前往 Microsoft Store 安装',
+          'download.ghTitle': 'GitHub 直接下载 (.exe)',
+          'download.ghBadge': '可选 · 含便携版',
           'download.label': 'PowerShell 校验 SHA-256',
           'download.hint':
-            '提示：当前免费版本暂未购买 Windows 商业代码签名证书，首次运行时系统可能弹出 SmartScreen「未知发布者」提示。核对 SHA-256 与 GitHub 仓库一致后，点击「更多信息 → 仍要运行」即可。',
+            '仅适用于 GitHub 直下 .exe：由于免费分发暂未购买商业 Windows 代码签名证书，首次运行可能弹出 SmartScreen「未知发布者」提示。核对 SHA-256 一致后点击「更多信息 → 仍要运行」即可。',
+          'download.ghBtn': '前往 GitHub Releases',
           'footer.privacy': '隐私政策',
           'footer.eula': '用户协议与免责声明',
           'footer.github': 'GitHub 分发仓'
@@ -269,7 +320,8 @@
           'hero.title': 'Zero-Setup Apple Developer<br /><span class="grad">Local Privacy Workspace</span>',
           'hero.desc':
             'No Go, OpenSSL, or Mac required. API keys, certificate private keys, and IPA packages stay strictly on your local disk, with MD5-verified TestFlight uploads and encrypted JSON team handoff.',
-          'hero.ctaDownload': 'Download for Windows (x64)',
+          'hero.storeTag': 'Recommended · Microsoft-Signed · No SmartScreen Warning',
+          'hero.ctaDownload': 'Direct Download on GitHub (.exe)',
           'hero.ctaChangelog': 'View Changelog',
           'hero.note': 'Free closed-source distribution · Not affiliated with Apple Inc. · Lawful developer use only',
           'features.title': 'Core Capabilities',
@@ -300,10 +352,19 @@
           'privacy.li3':
             '<strong>Verifiable integrity</strong>: Every release ships with <code>SHA256SUMS.txt</code> so you can verify checksums locally.',
           'privacy.moreLink': 'Read Full Privacy Policy & User Agreement →',
-          'download.title': 'Verification & Installation',
+          'download.title': 'Install Channels & Verification',
+          'download.sub': 'Microsoft Store is recommended for zero warnings and auto-updates. Use GitHub Releases if you need the portable or offline .exe.',
+          'download.storeBadge': 'Recommended · Signed',
+          'download.storeLi1': 'Signed by Microsoft Store — no "Unknown publisher" or SmartScreen warning.',
+          'download.storeLi2': 'Automatic updates through Microsoft Store and clean uninstall.',
+          'download.storeLi3': 'Identical features and local-first privacy guarantees as the standalone build.',
+          'download.storeBtn': 'Get it from Microsoft Store',
+          'download.ghTitle': 'Direct Download (.exe)',
+          'download.ghBadge': 'Optional · Portable Included',
           'download.label': 'Verify SHA-256 in PowerShell',
           'download.hint':
-            'Note: This free release is not yet signed with a commercial Windows code-signing certificate, so SmartScreen may show "Unknown publisher". After confirming the SHA-256 hash matches GitHub, click "More info → Run anyway".',
+            'Applies only to direct GitHub .exe downloads: this free build is not yet signed with a commercial Windows code-signing certificate, so SmartScreen may show "Unknown publisher". Verify the SHA-256 hash before clicking "More info → Run anyway", or use the Microsoft Store version.',
+          'download.ghBtn': 'Open GitHub Releases',
           'footer.privacy': 'Privacy Policy',
           'footer.eula': 'User Agreement',
           'footer.github': 'GitHub Releases'
