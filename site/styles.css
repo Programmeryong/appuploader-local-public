@@ -197,7 +197,18 @@ body {
   justify-content: center;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
+}
+
+.hero__store {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 16px;
+}
+
+ms-store-badge {
+  display: inline-block;
 }
 
 .btn {

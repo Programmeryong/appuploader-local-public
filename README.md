@@ -3,6 +3,7 @@
 > 免费、零环境依赖、本地隐私优先的 Apple 开发者桌面工具（**闭源免费分发 · 非 Apple Inc. 官方产品**）
 
 - **官方网站**：[https://appPush.lixinyong.com](https://appPush.lixinyong.com)
+- **微软应用商店**：[Microsoft Store（推荐，无 SmartScreen 警告）](https://apps.microsoft.com/detail/9p93d2zx6dpf)
 - **下载最新版**：[GitHub Releases](https://github.com/Programmeryong/appuploader-local-public/releases/latest)
 - **作者**：泳猿
 - **联系邮箱**：[yongyuan261210@gmail.com](mailto:yongyuan261210@gmail.com)
@@ -22,7 +23,8 @@
 
 ## 下载与校验
 
-请前往 [Releases 页面](https://github.com/Programmeryong/appuploader-local-public/releases/latest) 下载对应安装包，并使用本仓库的 [`SHA256SUMS.txt`](./SHA256SUMS.txt) 校验文件完整性：
+- **推荐方式（Microsoft Store）**：前往 [Microsoft Store 应用页面](https://apps.microsoft.com/detail/9p93d2zx6dpf) 一键安装（自带微软商店签名，自动更新，无「未知发布者」弹窗）。
+- **直接下载（GitHub Releases）**：前往 [Releases 页面](https://github.com/Programmeryong/appuploader-local-public/releases/latest) 下载对应安装包，并使用本仓库的 [`SHA256SUMS.txt`](./SHA256SUMS.txt) 校验文件完整性：
 
 ```powershell
 Get-FileHash ".\AppUploader Local-1.1.1-win-x64-setup.exe" -Algorithm SHA256

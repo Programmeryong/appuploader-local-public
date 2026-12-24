@@ -75,6 +75,12 @@
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     }
 
+    var storeBadges = document.querySelectorAll('ms-store-badge');
+    var badgeLang = resolved === 'en-US' ? 'en-us' : 'zh-cn';
+    for (var n = 0; n < storeBadges.length; n++) {
+      storeBadges[n].setAttribute('language', badgeLang);
+    }
+
     try {
       window.localStorage.setItem(STORAGE_KEY, resolved);
     } catch (e) {}
