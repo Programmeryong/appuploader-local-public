@@ -25,7 +25,7 @@
 请前往 [Releases 页面](https://github.com/Programmeryong/appuploader-local-public/releases/latest) 下载对应安装包，并使用本仓库的 [`SHA256SUMS.txt`](./SHA256SUMS.txt) 校验文件完整性：
 
 ```powershell
-Get-FileHash ".\AppUploader Local-1.1.0-win-x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\AppUploader Local-1.1.1-win-x64-setup.exe" -Algorithm SHA256
 ```
 
 > **Windows SmartScreen 提示**：由于本工具免费分发且暂未购买商业代码签名证书，首次运行时 Windows 可能提示「未知发布者」，核对 SHA-256 一致后点击「更多信息 → 仍要运行」即可。
