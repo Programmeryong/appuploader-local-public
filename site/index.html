@@ -19,12 +19,25 @@
           <span class="brand__name">AppUploader Local</span>
           <span class="brand__badge">v1.0.0</span>
         </a>
-        <nav class="nav__links">
-          <a href="#features">核心功能</a>
-          <a href="#privacy">隐私承诺</a>
-          <a href="#download">下载与校验</a>
-          <a href="https://github.com/Programmeryong/appuploader-local-public/issues" target="_blank" rel="noopener noreferrer">问题反馈</a>
-        </nav>
+        <div class="nav__right">
+          <nav class="nav__links">
+            <a href="#features" data-i18n="nav.features">核心功能</a>
+            <a href="#privacy" data-i18n="nav.privacy">隐私承诺</a>
+            <a href="#download" data-i18n="nav.download">下载与校验</a>
+            <a href="./privacy.html" data-i18n="nav.policy">隐私政策</a>
+            <a
+              href="https://github.com/Programmeryong/appuploader-local-public/issues"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="nav.issues"
+              >问题反馈</a
+            >
+          </nav>
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" data-set-lang="zh-CN" class="is-active" aria-pressed="true">中</button>
+            <button type="button" data-set-lang="en-US" aria-pressed="false">EN</button>
+          </div>
+        </div>
       </div>
     </header>
 
@@ -32,13 +45,13 @@
       <section class="hero container">
         <div class="hero__pill">
           <span class="dot"></span>
-          零第三方服务器 · 100% 直连 Apple 官方 API
+          <span data-i18n="hero.pill">零第三方服务器 · 100% 直连 Apple 官方 API</span>
         </div>
-        <h1>
+        <h1 data-i18n-html="hero.title">
           免环境的 Apple 开发者<br />
           <span class="grad">本地隐私工作台</span>
         </h1>
-        <p class="hero__desc">
+        <p class="hero__desc" data-i18n="hero.desc">
           无需 Go、OpenSSL 或 Mac 电脑。API 密钥、证书私钥与 IPA 安装包全程留在你的本机磁盘，支持 TestFlight 分片校验直传与团队加密 JSON 交接。
         </p>
         <div class="hero__actions">
@@ -47,6 +60,7 @@
             href="https://github.com/Programmeryong/appuploader-local-public/releases/latest"
             target="_blank"
             rel="noopener noreferrer"
+            data-i18n="hero.ctaDownload"
           >
             下载 Windows 版 (x64)
           </a>
@@ -55,70 +69,96 @@
             href="https://github.com/Programmeryong/appuploader-local-public/blob/main/CHANGELOG.md"
             target="_blank"
             rel="noopener noreferrer"
+            data-i18n="hero.ctaChangelog"
           >
             查看更新日志
           </a>
         </div>
-        <p class="hero__note">
+        <p class="hero__note" data-i18n="hero.note">
           免费闭源分发 · 非 Apple Inc. 官方产品 · 仅授权合法开发用途
         </p>
       </section>
 
       <section id="features" class="section container">
-        <h2 class="section__title">核心能力</h2>
-        <p class="section__sub">覆盖 iOS 开发、签名、打包与 TestFlight 提交日常全流程</p>
+        <h2 class="section__title" data-i18n="features.title">核心能力</h2>
+        <p class="section__sub" data-i18n="features.sub">
+          覆盖 iOS 开发、签名、打包与 TestFlight 提交日常全流程
+        </p>
         <div class="grid">
           <div class="card">
             <div class="card__tag">AUTH · JWT ES256</div>
-            <h3>API 密钥与多账号</h3>
-            <p>支持多套 Issuer ID / Key ID / .p8 私钥秒级切换、连通性测试与 <code>links.next</code> 全量分页。</p>
+            <h3 data-i18n="card1.title">API 密钥与多账号</h3>
+            <p data-i18n-html="card1.desc">
+              支持多套 Issuer ID / Key ID / .p8 私钥秒级切换、连通性测试与 <code>links.next</code> 全量分页。
+            </p>
           </div>
           <div class="card">
             <div class="card__tag">CERT · PKCS#12</div>
-            <h3>证书 / CSR / .p12 管理</h3>
-            <p>纯 JS 引擎本地生成 RSA-2048 密钥对与 CSR，无 OpenSSL 也能导出兼容 Xcode 与 HBuilderX 的 Legacy 3DES .p12。</p>
+            <h3 data-i18n="card2.title">证书 / CSR / .p12 管理</h3>
+            <p data-i18n="card2.desc">
+              纯 JS 引擎本地生成 RSA-2048 密钥对与 CSR，无 OpenSSL 也能导出兼容 Xcode 与 HBuilderX 的 Legacy 3DES .p12。
+            </p>
           </div>
           <div class="card">
             <div class="card__tag">PROVISIONING</div>
-            <h3>描述文件与 Bundle ID</h3>
-            <p>一站式创建、浏览、下载与吊销 Provisioning Profiles 及 App IDs，全部状态中文清晰映射。</p>
+            <h3 data-i18n="card3.title">描述文件与 Bundle ID</h3>
+            <p data-i18n="card3.desc">
+              一站式创建、浏览、下载与吊销 Provisioning Profiles 及 App IDs，全部状态中文清晰映射。
+            </p>
           </div>
           <div class="card">
             <div class="card__tag">IPA · DIRECT PUT</div>
-            <h3>TestFlight 直传与日志</h3>
-            <p>本地预检 Bundle ID、描述文件过期与调试标记；分片 MD5 校验、重试、随时取消、实时进度与提交历史记录。</p>
+            <h3 data-i18n="card4.title">TestFlight 直传与日志</h3>
+            <p data-i18n="card4.desc">
+              本地预检 Bundle ID、描述文件过期与调试标记；分片 MD5 校验、重试、随时取消、实时进度与提交历史记录。
+            </p>
           </div>
           <div class="card">
             <div class="card__tag">LAN · NO CLOUD</div>
-            <h3>局域网扫码获取 UDID</h3>
-            <p>内置临时局域网 HTTP 服务，手机同 Wi-Fi 扫码安装临时描述文件，UDID 直传本机并一键填入。</p>
+            <h3 data-i18n="card5.title">局域网扫码获取 UDID</h3>
+            <p data-i18n="card5.desc">
+              内置临时局域网 HTTP 服务，手机同 Wi-Fi 扫码安装临时描述文件，UDID 直传本机并一键填入。
+            </p>
           </div>
           <div class="card">
             <div class="card__tag">TEAM HANDOFF</div>
-            <h3>加密 JSON 团队交接</h3>
-            <p>支持 <code>scrypt + AES-256-GCM</code> 口令加密导出与导入冲突预览，人员交接安全可靠。</p>
+            <h3 data-i18n="card6.title">加密 JSON 团队交接</h3>
+            <p data-i18n-html="card6.desc">
+              支持 <code>scrypt + AES-256-GCM</code> 口令加密导出与导入冲突预览，人员交接安全可靠。
+            </p>
           </div>
         </div>
       </section>
 
       <section id="privacy" class="section container">
         <div class="privacy-box">
-          <h2>隐私与安全承诺</h2>
+          <h2 data-i18n="privacy.title">隐私与安全承诺</h2>
           <ul>
-            <li><strong>无任何后端业务服务器</strong>：不收集、不统计、不上传你的密钥、证书、UDID 或 IPA 包。</li>
-            <li><strong>本机静态保护</strong>：数据仅保存在本机 <code>app_data.json</code>，支持系统 <code>safeStorage</code>（DPAPI / Keychain）透明加密与 5 份轮转快照。</li>
-            <li><strong>可验证完整性</strong>：每个正式版本均在仓库提供 <code>SHA256SUMS.txt</code>，下载后可本地核对哈希。</li>
+            <li data-i18n-html="privacy.li1">
+              <strong>无任何后端业务服务器</strong>：不收集、不统计、不上传你的密钥、证书、UDID 或 IPA 包。
+            </li>
+            <li data-i18n-html="privacy.li2">
+              <strong>本机静态保护</strong>：数据仅保存在本机 <code>app_data.json</code>，支持系统 <code>safeStorage</code>（DPAPI / Keychain）透明加密与 5 份轮转快照。
+            </li>
+            <li data-i18n-html="privacy.li3">
+              <strong>可验证完整性</strong>：每个正式版本均在仓库提供 <code>SHA256SUMS.txt</code>，下载后可本地核对哈希。
+            </li>
           </ul>
+          <p style="margin: 14px 0 0; font-size: 0.88rem">
+            <a href="./privacy.html" style="color: var(--accent); font-weight: 600; text-decoration: none" data-i18n="privacy.moreLink">
+              查看完整隐私政策与用户协议 →
+            </a>
+          </p>
         </div>
       </section>
 
       <section id="download" class="section container">
-        <h2 class="section__title">校验与安装说明</h2>
+        <h2 class="section__title" data-i18n="download.title">校验与安装说明</h2>
         <div class="code-card">
-          <div class="code-card__label">PowerShell 校验 SHA-256</div>
+          <div class="code-card__label" data-i18n="download.label">PowerShell 校验 SHA-256</div>
           <pre><code>Get-FileHash ".\AppUploader Local-1.0.0-win-x64-setup.exe" -Algorithm SHA256</code></pre>
         </div>
-        <p class="hint">
+        <p class="hint" data-i18n="download.hint">
           提示：当前免费版本暂未购买 Windows 商业代码签名证书，首次运行时系统可能弹出 SmartScreen「未知发布者」提示。核对 SHA-256 与 GitHub 仓库一致后，点击「更多信息 → 仍要运行」即可。
         </p>
       </section>
@@ -131,12 +171,133 @@
           <a href="mailto:yongyuan261210@gmail.com">yongyuan261210@gmail.com</a>
         </div>
         <div class="footer__links">
-          <a href="https://github.com/Programmeryong/appuploader-local-public/blob/main/EULA.txt" target="_blank" rel="noopener noreferrer">用户协议与免责声明</a>
-          <a href="https://github.com/Programmeryong/appuploader-local-public/blob/main/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS</a>
-          <a href="https://github.com/Programmeryong/appuploader-local-public" target="_blank" rel="noopener noreferrer">GitHub 分发仓</a>
+          <a href="./privacy.html" data-i18n="footer.privacy">隐私政策</a>
+          <a href="./privacy.html#terms" data-i18n="footer.eula">用户协议与免责声明</a>
+          <a
+            href="https://github.com/Programmeryong/appuploader-local-public/blob/main/SHA256SUMS.txt"
+            target="_blank"
+            rel="noopener noreferrer"
+            >SHA256SUMS</a
+          >
+          <a
+            href="https://github.com/Programmeryong/appuploader-local-public"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="footer.github"
+            >GitHub 分发仓</a
+          >
         </div>
       </div>
     </footer>
+
+    <script>
+      window.SITE_I18N = {
+        'zh-CN': {
+          _title: 'AppUploader Local — 免费本地隐私优先的 Apple 开发者桌面工具',
+          _description:
+            'AppUploader Local 是一款免费、零环境依赖、本地隐私优先的 Apple 开发者桌面工具，支持证书/描述文件管理、局域网获取 UDID 与 TestFlight IPA 分片直传。',
+          'nav.features': '核心功能',
+          'nav.privacy': '隐私承诺',
+          'nav.download': '下载与校验',
+          'nav.policy': '隐私政策',
+          'nav.issues': '问题反馈',
+          'hero.pill': '零第三方服务器 · 100% 直连 Apple 官方 API',
+          'hero.title': '免环境的 Apple 开发者<br /><span class="grad">本地隐私工作台</span>',
+          'hero.desc':
+            '无需 Go、OpenSSL 或 Mac 电脑。API 密钥、证书私钥与 IPA 安装包全程留在你的本机磁盘，支持 TestFlight 分片校验直传与团队加密 JSON 交接。',
+          'hero.ctaDownload': '下载 Windows 版 (x64)',
+          'hero.ctaChangelog': '查看更新日志',
+          'hero.note': '免费闭源分发 · 非 Apple Inc. 官方产品 · 仅授权合法开发用途',
+          'features.title': '核心能力',
+          'features.sub': '覆盖 iOS 开发、签名、打包与 TestFlight 提交日常全流程',
+          'card1.title': 'API 密钥与多账号',
+          'card1.desc':
+            '支持多套 Issuer ID / Key ID / .p8 私钥秒级切换、连通性测试与 <code>links.next</code> 全量分页。',
+          'card2.title': '证书 / CSR / .p12 管理',
+          'card2.desc':
+            '纯 JS 引擎本地生成 RSA-2048 密钥对与 CSR，无 OpenSSL 也能导出兼容 Xcode 与 HBuilderX 的 Legacy 3DES .p12。',
+          'card3.title': '描述文件与 Bundle ID',
+          'card3.desc':
+            '一站式创建、浏览、下载与吊销 Provisioning Profiles 及 App IDs，全部状态中文清晰映射。',
+          'card4.title': 'TestFlight 直传与日志',
+          'card4.desc':
+            '本地预检 Bundle ID、描述文件过期与调试标记；分片 MD5 校验、重试、随时取消、实时进度与提交历史记录。',
+          'card5.title': '局域网扫码获取 UDID',
+          'card5.desc':
+            '内置临时局域网 HTTP 服务，手机同 Wi-Fi 扫码安装临时描述文件，UDID 直传本机并一键填入。',
+          'card6.title': '加密 JSON 团队交接',
+          'card6.desc':
+            '支持 <code>scrypt + AES-256-GCM</code> 口令加密导出与导入冲突预览，人员交接安全可靠。',
+          'privacy.title': '隐私与安全承诺',
+          'privacy.li1':
+            '<strong>无任何后端业务服务器</strong>：不收集、不统计、不上传你的密钥、证书、UDID 或 IPA 包。',
+          'privacy.li2':
+            '<strong>本机静态保护</strong>：数据仅保存在本机 <code>app_data.json</code>，支持系统 <code>safeStorage</code>（DPAPI / Keychain）透明加密与 5 份轮转快照。',
+          'privacy.li3':
+            '<strong>可验证完整性</strong>：每个正式版本均在仓库提供 <code>SHA256SUMS.txt</code>，下载后可本地核对哈希。',
+          'privacy.moreLink': '查看完整隐私政策与用户协议 →',
+          'download.title': '校验与安装说明',
+          'download.label': 'PowerShell 校验 SHA-256',
+          'download.hint':
+            '提示：当前免费版本暂未购买 Windows 商业代码签名证书，首次运行时系统可能弹出 SmartScreen「未知发布者」提示。核对 SHA-256 与 GitHub 仓库一致后，点击「更多信息 → 仍要运行」即可。',
+          'footer.privacy': '隐私政策',
+          'footer.eula': '用户协议与免责声明',
+          'footer.github': 'GitHub 分发仓'
+        },
+        'en-US': {
+          _title: 'AppUploader Local — Free, Local-First Privacy Workspace for Apple Developers',
+          _description:
+            'AppUploader Local is a free, zero-dependency, local-first desktop app for Apple developers: manage certificates and profiles, grab UDIDs over LAN, and upload IPAs directly to TestFlight.',
+          'nav.features': 'Features',
+          'nav.privacy': 'Privacy',
+          'nav.download': 'Verify',
+          'nav.policy': 'Privacy Policy',
+          'nav.issues': 'Issues',
+          'hero.pill': 'Zero Third-Party Servers · 100% Direct to Apple Official API',
+          'hero.title': 'Zero-Setup Apple Developer<br /><span class="grad">Local Privacy Workspace</span>',
+          'hero.desc':
+            'No Go, OpenSSL, or Mac required. API keys, certificate private keys, and IPA packages stay strictly on your local disk, with MD5-verified TestFlight uploads and encrypted JSON team handoff.',
+          'hero.ctaDownload': 'Download for Windows (x64)',
+          'hero.ctaChangelog': 'View Changelog',
+          'hero.note': 'Free closed-source distribution · Not affiliated with Apple Inc. · Lawful developer use only',
+          'features.title': 'Core Capabilities',
+          'features.sub': 'Covers daily iOS signing, provisioning, packaging, and TestFlight delivery workflows',
+          'card1.title': 'API Keys & Multi-Account',
+          'card1.desc':
+            'Switch instantly across multiple Issuer ID / Key ID / .p8 keys with auth tests and full <code>links.next</code> pagination.',
+          'card2.title': 'Certificates / CSR / .p12',
+          'card2.desc':
+            'Pure-JS local RSA-2048 keygen and CSR creation; export Legacy 3DES .p12 files compatible with Xcode and HBuilderX without OpenSSL.',
+          'card3.title': 'Profiles & Bundle IDs',
+          'card3.desc':
+            'Create, inspect, download, and revoke Provisioning Profiles and App IDs with human-readable status labels.',
+          'card4.title': 'TestFlight Upload & Logs',
+          'card4.desc':
+            'Local preflight for Bundle ID, profile expiration, and debug flags; MD5 chunk verification, retries, cancellation, live progress, and history logs.',
+          'card5.title': 'LAN QR UDID Retrieval',
+          'card5.desc':
+            'Built-in temporary LAN HTTP server: scan on the same Wi-Fi to install a temporary profile and send the UDID straight to your PC.',
+          'card6.title': 'Encrypted JSON Handoff',
+          'card6.desc':
+            'Export backups protected by <code>scrypt + AES-256-GCM</code> with conflict preview on import for safe team transitions.',
+          'privacy.title': 'Privacy & Security Commitments',
+          'privacy.li1':
+            '<strong>No backend servers</strong>: Zero collection, telemetry, or upload of your keys, certificates, UDIDs, or IPA files.',
+          'privacy.li2':
+            '<strong>Local protection at rest</strong>: Stored only in local <code>app_data.json</code> with optional OS <code>safeStorage</code> (DPAPI / Keychain) encryption and 5 rotating snapshots.',
+          'privacy.li3':
+            '<strong>Verifiable integrity</strong>: Every release ships with <code>SHA256SUMS.txt</code> so you can verify checksums locally.',
+          'privacy.moreLink': 'Read Full Privacy Policy & User Agreement →',
+          'download.title': 'Verification & Installation',
+          'download.label': 'Verify SHA-256 in PowerShell',
+          'download.hint':
+            'Note: This free release is not yet signed with a commercial Windows code-signing certificate, so SmartScreen may show "Unknown publisher". After confirming the SHA-256 hash matches GitHub, click "More info → Run anyway".',
+          'footer.privacy': 'Privacy Policy',
+          'footer.eula': 'User Agreement',
+          'footer.github': 'GitHub Releases'
+        }
+      };
+    </script>
+    <script src="./i18n.js"></script>
   </body>
 </html>
-

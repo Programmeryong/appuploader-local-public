@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>隐私政策与用户协议 — AppUploader Local</title>
+    <meta
+      name="description"
+      content="AppUploader Local 官方隐私政策与用户协议：零第三方服务器、零数据收集、本地存储保护与 Apple 官方 API 直连说明。"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav__inner container">
+        <a class="brand" href="./index.html">
+          <img src="./icon.png" alt="AppUploader Local" class="brand__icon" />
+          <span class="brand__name">AppUploader Local</span>
+          <span class="brand__badge">v1.0.0</span>
+        </a>
+        <div class="nav__right">
+          <nav class="nav__links">
+            <a href="./index.html" data-i18n="nav.home">首页</a>
+            <a href="./privacy.html" class="is-current" data-i18n="nav.policy">隐私政策</a>
+            <a href="#terms" data-i18n="nav.terms">用户协议</a>
+            <a
+              href="https://github.com/Programmeryong/appuploader-local-public/issues"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="nav.issues"
+              >问题反馈</a
+            >
+          </nav>
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" data-set-lang="zh-CN" class="is-active" aria-pressed="true">中</button>
+            <button type="button" data-set-lang="en-US" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Chinese Version -->
+      <div data-lang="zh-CN">
+        <section class="legal-hero">
+          <a class="legal-back" href="./index.html">← 返回首页</a>
+          <div class="hero__pill">
+            <span class="dot"></span>
+            零第三方服务器 · 不收集任何个人数据
+          </div>
+          <h1>隐私政策与用户协议</h1>
+          <div class="legal-meta">
+            <span><strong>生效日期：</strong>2026 年 12 月 23 日</span>
+            <span><strong>最后更新：</strong>2026 年 12 月 24 日</span>
+            <span><strong>作者：</strong>泳猿</span>
+            <span><strong>联系邮箱：</strong><a href="mailto:yongyuan261210@gmail.com">yongyuan261210@gmail.com</a></span>
+          </div>
+        </section>
+
+        <div class="legal-summary">
+          <div class="legal-pill-card">
+            <strong>无后台服务器</strong>
+            <span>不收集、不统计、不上传任何用户信息、密钥或安装包。</span>
+          </div>
+          <div class="legal-pill-card">
+            <strong>100% 本机存储</strong>
+            <span>配置与凭证仅保存在你的电脑本地，支持系统级加密保护。</span>
+          </div>
+          <div class="legal-pill-card">
+            <strong>仅直连官方 API</strong>
+            <span>网络请求仅访问 Apple 官方接口与预签名上传地址。</span>
+          </div>
+        </div>
+
+        <nav class="legal-toc" aria-label="目录">
+          <a href="#privacy-zh">隐私政策</a>
+          <a href="#data-storage-zh">本地存储与加密</a>
+          <a href="#network-zh">网络通信说明</a>
+          <a href="#terms">用户协议与免责声明</a>
+          <a href="#contact-zh">联系方式</a>
+        </nav>
+
+        <article id="privacy-zh" class="legal-card">
+          <h2>一、隐私政策（Privacy Policy）</h2>
+          <p>
+            <strong>AppUploader Local</strong>（以下简称“本软件”）由个人开发者 <strong>泳猿</strong> 开发并免费提供。我们高度重视您的隐私与凭证安全，本隐私政策旨在清晰说明本软件如何处理您的数据。
+          </p>
+          <div class="legal-callout">
+            <strong>核心承诺：</strong>本软件<strong>不设任何第三方后端业务服务器</strong>，<strong>不收集、不分析、不出售、不共享</strong>任何个人身份信息、Apple 账号信息、API 私钥、证书密码、设备 UDID 或 <code>.ipa</code> 安装包。本软件不包含任何广告 SDK 或遥测统计组件。
+          </div>
+
+          <h3>1. 我们不会收集的数据</h3>
+          <ul>
+            <li>无账号注册或登录体系，不收集您的姓名、手机号、邮箱或 IP 地址。</li>
+            <li>不收集或上报您的 Apple Developer <strong>Issuer ID</strong>、<strong>Key ID</strong>、<strong>.p8 私钥</strong>、<strong>.p12 / PEM 证书私钥与密码</strong>。</li>
+            <li>不收集或上报您的应用列表、Bundle ID、描述文件（<code>.mobileprovision</code>）、测试设备 UDID 或 <code>.ipa</code> 文件内容。</li>
+            <li>不进行使用频率埋点、崩溃遥测自动回传或广告追踪。</li>
+          </ul>
+
+          <h3 id="data-storage-zh">2. 本地数据存储与安全机制</h3>
+          <p>本软件产生的全部数据仅保存在您自己的设备本地：</p>
+          <table class="legal-table">
+            <thead>
+              <tr>
+                <th>本地文件</th>
+                <th>默认路径（Windows）</th>
+                <th>用途与保护方式</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>app_data.json</code></td>
+                <td><code>%APPDATA%\appuploader-electron\app_data.json</code></td>
+                <td>保存 API 密钥、本地证书记录与 TestFlight 上传日志。系统支持时自动启用 <code>safeStorage</code>（DPAPI / Keychain）透明静态保护，并自动保留最多 5 份轮转快照。</td>
+              </tr>
+              <tr>
+                <td><code>settings.json</code></td>
+                <td><code>%APPDATA%\appuploader-electron\settings.json</code></td>
+                <td>仅保存界面偏好（如语言设置），不会包含在团队导出备份中。</td>
+              </tr>
+            </tbody>
+          </table>
+          <ul>
+            <li><strong>团队交接导出</strong>：手动导出 JSON 时可设置口令，使用 <code>scrypt + AES-256-GCM</code> 强加密保护，导入前提供冲突预览与自动备份。</li>
+            <li><strong>数据删除与控制</strong>：您对本地数据拥有完全控制权。随时可在软件内删除单条记录，或直接删除上述本地文件夹（卸载前/后均可手动清理）即可彻底清除所有数据。</li>
+          </ul>
+
+          <h3 id="network-zh">3. 网络通信范围</h3>
+          <p>除以下由您主动触发的必要通信外，本软件不会发起任何外部网络连接：</p>
+          <ul>
+            <li><strong>Apple 官方 REST API</strong>：直连 <code>https://api.appstoreconnect.apple.com</code>，用于管理应用、Bundle ID、证书、描述文件、测试设备及申请 TestFlight 上传任务。</li>
+            <li><strong>Apple 预签名上传地址</strong>：上传 <code>.ipa</code> 分片时，直接向 Apple 官方接口返回的预签名 URL 发起分片传输与 MD5 校验，不经过任何中转服务器。</li>
+            <li><strong>局域网扫码获取 UDID（可选）</strong>：仅在您手动点击“获取 UDID”后，本软件会在本机临时开启局域网 HTTP 服务供同一 Wi-Fi 下的 iPhone 扫码回传 UDID；关闭弹窗或获取完成后立即停止服务。</li>
+          </ul>
+
+          <h3>4. 第三方服务与官网托管</h3>
+          <p>
+            本官方网站静态页面托管于 Cloudflare Pages，安装包分发与问题反馈托管于 GitHub。访问上述网页时，Cloudflare 或 GitHub 可能会按照各自的隐私政策处理基础访问日志（如 HTTP 请求头与 IP）。本桌面软件本身不会向 Cloudflare、GitHub 或作者发送任何使用数据。
+          </p>
+
+          <h3>5. 未成年人隐私与政策更新</h3>
+          <p>
+            本软件面向 Apple 开发者与软件工程人员，不面向未满 13 周岁的儿童设计。如未来因功能调整需要更新本隐私政策，我们将在本页面更新生效日期并说明变更内容。
+          </p>
+        </article>
+
+        <article id="terms" class="legal-card">
+          <h2>二、用户协议与免责声明（User Agreement &amp; Disclaimer）</h2>
+          <p>
+            在安装、复制或使用 <strong>AppUploader Local</strong> 前，请仔细阅读并充分理解以下条款。点击“我接受”或安装、使用本软件，即视为您同意受本协议约束。
+          </p>
+
+          <h3>1. 非官方声明与知识产权</h3>
+          <ol>
+            <li>本软件是由个人开发者 <strong>泳猿</strong> 开发并免费提供的桌面辅助工具，<strong>并非 Apple Inc.（苹果公司）官方产品，亦未获得 Apple 的背书、赞助或授权</strong>。</li>
+            <li>“Apple”、“App Store Connect”、“TestFlight”、“iOS”、“macOS” 等名称与标识均为 Apple Inc. 的注册商标，归其各自权利人所有。</li>
+            <li>本软件仅通过 Apple 公开提供的官方 REST API 与标准文件格式（PKCS#12 / CSR / Provisioning Profile / IPA）协助开发者完成日常操作。</li>
+          </ol>
+
+          <h3>2. 许可范围</h3>
+          <ol>
+            <li>本软件免费提供给个人及企业内部用于合法的 Apple 开发者资源管理与 TestFlight 构建上传。</li>
+            <li>禁止将本软件用于任何违反法律法规或 Apple Developer 协议的用途（包括但不限于恶意签名、灰产分发、盗用他人开发者账号等）。</li>
+            <li>禁止在未经作者允许的情况下，将本软件打包为收费软件售卖或冒充官方/作者名义发布。</li>
+          </ol>
+
+          <h3>3. 用户安全与备份义务</h3>
+          <ol>
+            <li>您应自行妥善保管 Apple API <code>.p8</code> 私钥、证书 <code>.p12</code> 密码、加密导出备份口令以及本地数据文件，切勿将其泄露给无关人员或提交至公开代码仓库。</li>
+            <li>撤销证书、删除描述文件、删除本地私钥记录等操作可能<strong>不可逆</strong>；操作前请务必自行确认并做好备份。</li>
+            <li>如因电脑感染病毒、权限失控、误操作或明文备份外泄导致的损失，均由您自行承担。</li>
+          </ol>
+
+          <h3>4. 免责声明（按“现状”提供）</h3>
+          <ol>
+            <li>本软件依据 <strong>“现状（AS-IS）”</strong> 免费提供，作者不对软件的适销性、特定用途适用性、持续可用性或零缺陷作出任何明示或暗示的担保。</li>
+            <li>因 Apple 官方 API 调整、网络故障、系统环境差异、证书配置错误、审核驳回或使用本软件产生的任何直接、间接、附带或后果性损失，作者在适用法律允许的最大范围内不承担任何赔偿责任。</li>
+          </ol>
+
+          <h3 id="contact-zh">5. 联系方式</h3>
+          <p>如您对本隐私政策或用户协议有任何疑问、发现安全隐患或需要协助，请联系：</p>
+          <ul>
+            <li><strong>作者：</strong>泳猿</li>
+            <li><strong>邮箱：</strong><a href="mailto:yongyuan261210@gmail.com">yongyuan261210@gmail.com</a></li>
+            <li><strong>问题反馈：</strong><a href="https://github.com/Programmeryong/appuploader-local-public/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- English Version -->
+      <div data-lang="en-US" hidden>
+        <section class="legal-hero">
+          <a class="legal-back" href="./index.html">← Back to Home</a>
+          <div class="hero__pill">
+            <span class="dot"></span>
+            Zero Third-Party Servers · No Personal Data Collected
+          </div>
+          <h1>Privacy Policy &amp; User Agreement</h1>
+          <div class="legal-meta">
+            <span><strong>Effective Date:</strong> December 23, 2026</span>
+            <span><strong>Last Updated:</strong> December 24, 2026</span>
+            <span><strong>Author:</strong> 泳猿</span>
+            <span><strong>Contact:</strong> <a href="mailto:yongyuan261210@gmail.com">yongyuan261210@gmail.com</a></span>
+          </div>
+        </section>
+
+        <div class="legal-summary">
+          <div class="legal-pill-card">
+            <strong>No Backend Server</strong>
+            <span>Zero collection, analytics, or upload of user info, keys, or IPA files.</span>
+          </div>
+          <div class="legal-pill-card">
+            <strong>100% Local Storage</strong>
+            <span>Credentials stay strictly on your device with optional OS-level encryption.</span>
+          </div>
+          <div class="legal-pill-card">
+            <strong>Official API Only</strong>
+            <span>Network calls go directly to Apple's official API and pre-signed upload URLs.</span>
+          </div>
+        </div>
+
+        <nav class="legal-toc" aria-label="Contents">
+          <a href="#privacy-en">Privacy Policy</a>
+          <a href="#data-storage-en">Local Storage &amp; Encryption</a>
+          <a href="#network-en">Network Activity</a>
+          <a href="#terms-en">User Agreement &amp; Disclaimer</a>
+          <a href="#contact-en">Contact</a>
+        </nav>
+
+        <article id="privacy-en" class="legal-card">
+          <h2>1. Privacy Policy</h2>
+          <p>
+            <strong>AppUploader Local</strong> ("the Software") is independently developed and provided free of charge by <strong>泳猿</strong>. We take your privacy and credential security seriously. This Privacy Policy explains clearly how the Software handles data.
+          </p>
+          <div class="legal-callout">
+            <strong>Core Commitment:</strong> The Software operates <strong>no third-party backend servers</strong> and <strong>does not collect, track, analyze, sell, or share</strong> any personal data, Apple account credentials, API private keys, certificate passwords, device UDIDs, or <code>.ipa</code> packages. It contains no advertising SDKs or telemetry.
+          </div>
+
+          <h3>1.1 Data We Do Not Collect</h3>
+          <ul>
+            <li>No account registration or sign-in; we do not collect your name, phone number, email address, or IP address.</li>
+            <li>We do not collect or transmit your Apple Developer <strong>Issuer ID</strong>, <strong>Key ID</strong>, <strong>.p8 private key</strong>, or <strong>.p12 / PEM private keys and passwords</strong>.</li>
+            <li>We do not collect or transmit your app list, Bundle IDs, Provisioning Profiles (<code>.mobileprovision</code>), device UDIDs, or <code>.ipa</code> contents.</li>
+            <li>No usage tracking, automatic crash telemetry, or ad identifiers.</li>
+          </ul>
+
+          <h3 id="data-storage-en">1.2 Local Data Storage &amp; Protection</h3>
+          <p>All data created by the Software is stored strictly on your local computer:</p>
+          <table class="legal-table">
+            <thead>
+              <tr>
+                <th>Local File</th>
+                <th>Default Path (Windows)</th>
+                <th>Purpose &amp; Protection</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>app_data.json</code></td>
+                <td><code>%APPDATA%\appuploader-electron\app_data.json</code></td>
+                <td>Stores API keys, local certificate records, and TestFlight upload logs. Protected via OS <code>safeStorage</code> (DPAPI / Keychain) where available, with up to 5 rotating local backup snapshots.</td>
+              </tr>
+              <tr>
+                <td><code>settings.json</code></td>
+                <td><code>%APPDATA%\appuploader-electron\settings.json</code></td>
+                <td>Stores UI preferences only (such as display language) and is never included in team handoff exports.</td>
+              </tr>
+            </tbody>
+          </table>
+          <ul>
+            <li><strong>Encrypted Team Handoff Exports</strong>: Manual JSON exports support optional passphrase encryption using <code>scrypt + AES-256-GCM</code>, with conflict preview and automatic local backup before importing.</li>
+            <li><strong>Data Control &amp; Deletion</strong>: You retain full control over your data. Delete individual records inside the app or remove the local folder above at any time to permanently erase all data.</li>
+          </ul>
+
+          <h3 id="network-en">1.3 Network Communication</h3>
+          <p>The Software makes no external network requests except the following user-initiated operations:</p>
+          <ul>
+            <li><strong>Apple Official REST API</strong>: Connects directly to <code>https://api.appstoreconnect.apple.com</code> to manage apps, Bundle IDs, certificates, provisioning profiles, devices, and TestFlight upload sessions.</li>
+            <li><strong>Apple Pre-Signed Upload URLs</strong>: Streams <code>.ipa</code> chunks with MD5 verification directly to pre-signed URLs returned by Apple's official API, with zero relay servers.</li>
+            <li><strong>LAN QR UDID Retrieval (Optional)</strong>: Only when you explicitly open "Get UDID", the app temporarily starts a local-network HTTP server so an iPhone on the same Wi-Fi can return its UDID directly to your PC. The server stops immediately when finished or closed.</li>
+          </ul>
+
+          <h3>1.4 Website Hosting &amp; Distribution</h3>
+          <p>
+            This static website is hosted on Cloudflare Pages, and release binaries/issues are hosted on GitHub. Visiting those web pages is governed by Cloudflare's and GitHub's respective privacy policies for standard web logs (such as IP addresses and HTTP headers). The desktop Software itself sends no data to Cloudflare, GitHub, or the author.
+          </p>
+
+          <h3>1.5 Children's Privacy &amp; Policy Updates</h3>
+          <p>
+            The Software is intended for software developers and is not directed at children under 13. If this policy is updated in the future, the revised effective date and summary will be published on this page.
+          </p>
+        </article>
+
+        <article id="terms-en" class="legal-card">
+          <h2>2. User Agreement &amp; Disclaimer</h2>
+          <p>
+            By installing, copying, or using <strong>AppUploader Local</strong>, you agree to the terms below. If you do not agree, do not install or use the Software.
+          </p>
+
+          <h3>2.1 Unofficial Disclaimer &amp; Trademarks</h3>
+          <ol>
+            <li>Independently developed and provided free of charge by <strong>泳猿</strong>. The Software is <strong>not an official Apple Inc. product</strong> and is not affiliated with, endorsed by, or sponsored by Apple Inc.</li>
+            <li>"Apple", "App Store Connect", "TestFlight", "iOS", and "macOS" are trademarks of Apple Inc., belonging to their respective owners.</li>
+            <li>The Software interacts only with Apple's publicly documented REST API and standard formats (PKCS#12 / CSR / Provisioning Profile / IPA).</li>
+          </ol>
+
+          <h3>2.2 Permitted Use</h3>
+          <ol>
+            <li>Free for lawful personal and internal enterprise Apple developer resource management and TestFlight uploads.</li>
+            <li>Unlawful use or use violating Apple Developer agreements (such as malicious signing, unauthorized distribution, or credential misuse) is strictly prohibited.</li>
+            <li>Commercial repackaging, reselling, or impersonating the official product or author without permission is prohibited.</li>
+          </ol>
+
+          <h3>2.3 Security &amp; Backup Responsibility</h3>
+          <ol>
+            <li>You are solely responsible for safeguarding your Apple API <code>.p8</code> keys, <code>.p12</code> passwords, export passphrases, and local data files. Do not commit them to public repositories.</li>
+            <li>Revoking certificates, deleting provisioning profiles, or removing local private keys may be <strong>irreversible</strong>. Always verify and keep backups before proceeding.</li>
+            <li>The author is not responsible for losses caused by malware, compromised devices, user error, or accidental disclosure of plaintext backups.</li>
+          </ol>
+
+          <h3>2.4 Disclaimer of Warranties (AS-IS)</h3>
+          <ol>
+            <li>The Software is provided <strong>"AS-IS"</strong> without warranty of any kind, express or implied, including merchantability, fitness for a particular purpose, uninterrupted availability, or freedom from defects.</li>
+            <li>To the maximum extent permitted by applicable law, the author shall not be liable for any direct, indirect, incidental, or consequential damages arising from Apple API changes, network failures, environment differences, signing errors, App Store review rejections, or use of the Software.</li>
+          </ol>
+
+          <h3 id="contact-en">2.5 Contact</h3>
+          <p>For questions about this Privacy Policy or User Agreement, security reports, or feedback:</p>
+          <ul>
+            <li><strong>Author:</strong> 泳猿</li>
+            <li><strong>Email:</strong> <a href="mailto:yongyuan261210@gmail.com">yongyuan261210@gmail.com</a></li>
+            <li><strong>Issues:</strong> <a href="https://github.com/Programmeryong/appuploader-local-public/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
+          </ul>
+        </article>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <strong>AppUploader Local</strong> · Copyright © 2026 <strong>泳猿</strong> ·
+          <a href="mailto:yongyuan261210@gmail.com">yongyuan261210@gmail.com</a>
+        </div>
+        <div class="footer__links">
+          <a href="./index.html" data-i18n="footer.home">首页</a>
+          <a
+            href="https://github.com/Programmeryong/appuploader-local-public/blob/main/EULA.txt"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="footer.eula"
+            >EULA 原文</a
+          >
+          <a
+            href="https://github.com/Programmeryong/appuploader-local-public/blob/main/SHA256SUMS.txt"
+            target="_blank"
+            rel="noopener noreferrer"
+            >SHA256SUMS</a
+          >
+          <a
+            href="https://github.com/Programmeryong/appuploader-local-public"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="footer.github"
+            >GitHub 分发仓</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      window.SITE_I18N = {
+        'zh-CN': {
+          _title: '隐私政策与用户协议 — AppUploader Local',
+          _description: 'AppUploader Local 官方隐私政策与用户协议：零第三方服务器、零数据收集、本地存储保护与 Apple 官方 API 直连说明。',
+          'nav.home': '首页',
+          'nav.policy': '隐私政策',
+          'nav.terms': '用户协议',
+          'nav.issues': '问题反馈',
+          'footer.home': '返回首页',
+          'footer.eula': 'EULA 原文',
+          'footer.github': 'GitHub 分发仓'
+        },
+        'en-US': {
+          _title: 'Privacy Policy & User Agreement — AppUploader Local',
+          _description: 'Official Privacy Policy and User Agreement for AppUploader Local: zero third-party servers, zero data collection, local storage protection, and direct Apple API access.',
+          'nav.home': 'Home',
+          'nav.policy': 'Privacy Policy',
+          'nav.terms': 'Terms',
+          'nav.issues': 'Issues',
+          'footer.home': 'Home',
+          'footer.eula': 'EULA Text',
+          'footer.github': 'GitHub Releases'
+        }
+      };
+    </script>
+    <script src="./i18n.js"></script>
+  </body>
+</html>
