@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://appPush.lixinyong.com/sitemap.xml
+

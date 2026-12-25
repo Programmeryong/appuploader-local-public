@@ -8,9 +8,54 @@
       name="description"
       content="签匣 (AppUploader Local) 是一款免费、零环境依赖、本地隐私优先的 iOS 证书与上架助手，支持证书/描述文件管理、离线诊断、局域网获取 UDID 与 TestFlight IPA 分片直传。"
     />
+    <link rel="canonical" href="https://appPush.lixinyong.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="签匣 (AppUploader Local) — 本地隐私 iOS 证书与上架助手" />
+    <meta
+      property="og:description"
+      content="免费、零环境依赖、本地隐私优先的 iOS 证书与上架助手：Windows 免 Mac 生成 .p12/.mobileprovision、离线签名诊断、局域网获取 UDID 与 TestFlight IPA 分片直传。"
+    />
+    <meta property="og:url" content="https://appPush.lixinyong.com/" />
+    <meta property="og:image" content="https://appPush.lixinyong.com/icon.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="签匣 (AppUploader Local) — 本地隐私 iOS 证书与上架助手" />
+    <meta
+      name="twitter:description"
+      content="Windows 免 Mac 申请 iOS 证书 (.p12) / 描述文件 (.mobileprovision) 与直传 IPA 到 TestFlight，零第三方服务器。"
+    />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=1.1.1-2" />
+    <link rel="stylesheet" href="./styles.css?v=1.1.2" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "签匣 (AppUploader Local)",
+        "alternateName": "AppUploader Local",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "url": "https://appPush.lixinyong.com/",
+        "downloadUrl": "https://apps.microsoft.com/detail/9p93d2zx6dpf",
+        "softwareVersion": "1.1.1",
+        "author": {
+          "@type": "Person",
+          "name": "泳猿",
+          "email": "yongyuan261210@gmail.com"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
     <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zyebb0h40c");
+    </script>
   </head>
   <body>
     <header class="nav">
@@ -165,6 +210,49 @@
         </div>
       </section>
 
+      <section id="guides" class="section container">
+        <h2 class="section__title" data-i18n="guides.title">使用指南</h2>
+        <p class="section__sub" data-i18n="guides.sub">
+          从申请 .p12 证书到上传 TestFlight，面向 Windows / uni-app / Flutter 开发者的实操教程
+        </p>
+        <div class="guides-grid">
+          <a class="guide-card" href="./guides/ios-certificate-p12-mobileprovision.html">
+            <span class="card__tag">GUIDE · 01</span>
+            <h3 data-i18n="guides.g1Title">Windows 免 Mac 申请 iOS 证书 (.p12) 与描述文件</h3>
+            <p data-i18n="guides.g1Desc">纯本地生成 RSA-2048 CSR 与 Legacy 3DES .p12，离线诊断密码、SHA-1 指纹、私钥匹配与 UDID。</p>
+            <span class="guide-card__more" data-i18n="guides.readMore">阅读完整教程 →</span>
+          </a>
+          <a class="guide-card" href="./guides/upload-ipa-testflight-windows.html">
+            <span class="card__tag">GUIDE · 02</span>
+            <h3 data-i18n="guides.g2Title">Windows 上传 IPA 到 TestFlight 完整指南</h3>
+            <p data-i18n="guides.g2Desc">配置 App Store Connect API 密钥 (.p8)，完成 6 项本地深度预检并分片 MD5 校验直传 Apple。</p>
+            <span class="guide-card__more" data-i18n="guides.readMore">阅读完整教程 →</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="faq" class="section container">
+        <h2 class="section__title" data-i18n="faq.title">常见问题</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq.q1">没有 Mac 电脑和 OpenSSL，可以在 Windows 上申请 iOS 证书并上传 TestFlight 吗？</summary>
+            <p data-i18n="faq.a1">可以。签匣内置纯 JS 密码学引擎与 Apple 官方 REST API 客户端，无需 Go、OpenSSL、Xcode 或 Transporter，即可在 Windows 10/11 上完成证书、描述文件与 IPA 分片直传。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">适合 HBuilderX、uni-app 和 Flutter 云打包用户吗？</summary>
+            <p data-i18n="faq.a2">适合。导出的 Legacy 3DES .p12（支持可选附带 WWDR 中间证书链）与 .mobileprovision 可直接用于 HBuilderX、uni-app、Flutter 及 Xcode，并支持离线诊断常见签名报错。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">我的 .p8 私钥、.p12 密码和 .ipa 安装包会上传到第三方服务器吗？</summary>
+            <p data-i18n="faq.a3">不会。签匣不设任何后端业务服务器，所有凭证与安装包全程留在本机磁盘，网络请求仅直连 Apple 官方 API 及其返回的预签名上传地址。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">Microsoft Store 商店版和 GitHub 直下 .exe 版有什么区别？</summary>
+            <p data-i18n="faq.a4">核心功能完全一致。Microsoft Store 版自带微软官方签名，无 SmartScreen「未知发布者」警告且自动更新；GitHub Releases 额外提供免安装便携版，适合离线环境，需自行核对 SHA-256。</p>
+          </details>
+        </div>
+      </section>
+
       <section id="download" class="section container">
         <h2 class="section__title" data-i18n="download.title">安装渠道与校验说明</h2>
         <p class="section__sub" data-i18n="download.sub">
@@ -303,6 +391,22 @@
           'download.hint':
             '仅适用于 GitHub 直下 .exe：由于免费分发暂未购买商业 Windows 代码签名证书，首次运行可能弹出 SmartScreen「未知发布者」提示。核对 SHA-256 一致后点击「更多信息 → 仍要运行」即可。',
           'download.ghBtn': '前往 GitHub Releases',
+          'guides.title': '使用指南',
+          'guides.sub': '从申请 .p12 证书到上传 TestFlight，面向 Windows / uni-app / Flutter 开发者的实操教程',
+          'guides.g1Title': 'Windows 免 Mac 申请 iOS 证书 (.p12) 与描述文件',
+          'guides.g1Desc': '纯本地生成 RSA-2048 CSR 与 Legacy 3DES .p12，离线诊断密码、SHA-1 指纹、私钥匹配与 UDID。',
+          'guides.g2Title': 'Windows 上传 IPA 到 TestFlight 完整指南',
+          'guides.g2Desc': '配置 App Store Connect API 密钥 (.p8)，完成 6 项本地深度预检并分片 MD5 校验直传 Apple。',
+          'guides.readMore': '阅读完整教程 →',
+          'faq.title': '常见问题',
+          'faq.q1': '没有 Mac 电脑和 OpenSSL，可以在 Windows 上申请 iOS 证书并上传 TestFlight 吗？',
+          'faq.a1': '可以。签匣内置纯 JS 密码学引擎与 Apple 官方 REST API 客户端，无需 Go、OpenSSL、Xcode 或 Transporter，即可在 Windows 10/11 上完成证书、描述文件与 IPA 分片直传。',
+          'faq.q2': '适合 HBuilderX、uni-app 和 Flutter 云打包用户吗？',
+          'faq.a2': '适合。导出的 Legacy 3DES .p12（支持可选附带 WWDR 中间证书链）与 .mobileprovision 可直接用于 HBuilderX、uni-app、Flutter 及 Xcode，并支持离线诊断常见签名报错。',
+          'faq.q3': '我的 .p8 私钥、.p12 密码和 .ipa 安装包会上传到第三方服务器吗？',
+          'faq.a3': '不会。签匣不设任何后端业务服务器，所有凭证与安装包全程留在本机磁盘，网络请求仅直连 Apple 官方 API 及其返回的预签名上传地址。',
+          'faq.q4': 'Microsoft Store 商店版和 GitHub 直下 .exe 版有什么区别？',
+          'faq.a4': '核心功能完全一致。Microsoft Store 版自带微软官方签名，无 SmartScreen「未知发布者」警告且自动更新；GitHub Releases 额外提供免安装便携版，适合离线环境，需自行核对 SHA-256。',
           'footer.privacy': '隐私政策',
           'footer.eula': '用户协议与免责声明',
           'footer.github': 'GitHub 分发仓'
@@ -365,12 +469,28 @@
           'download.hint':
             'Applies only to direct GitHub .exe downloads: this free build is not yet signed with a commercial Windows code-signing certificate, so SmartScreen may show "Unknown publisher". Verify the SHA-256 hash before clicking "More info → Run anyway", or use the Microsoft Store version.',
           'download.ghBtn': 'Open GitHub Releases',
+          'guides.title': 'Practical Guides',
+          'guides.sub': 'Step-by-step guides for Windows, uni-app, HBuilderX, and Flutter developers',
+          'guides.g1Title': 'Apply for iOS .p12 Certificate & Profile on Windows (No Mac)',
+          'guides.g1Desc': 'Generate RSA-2048 CSR and Legacy 3DES .p12 locally, and inspect fingerprints, key match, and UDIDs offline.',
+          'guides.g2Title': 'Upload IPA to TestFlight from Windows (No Transporter)',
+          'guides.g2Desc': 'Set up your App Store Connect .p8 API key, run 6 local pre-flight checks, and stream MD5-verified chunks to Apple.',
+          'guides.readMore': 'Read Guide →',
+          'faq.title': 'Frequently Asked Questions',
+          'faq.q1': 'Can I create iOS certificates and upload to TestFlight on Windows without a Mac or OpenSSL?',
+          'faq.a1': 'Yes. AppUploader Local ships a pure-JS crypto engine and direct Apple REST API client, so Windows 10/11 users need no Go, OpenSSL, Xcode, or Transporter.',
+          'faq.q2': 'Does it work with HBuilderX, uni-app, and Flutter builds?',
+          'faq.a2': 'Yes. Exported Legacy 3DES .p12 files (with optional WWDR intermediate CA chain) and .mobileprovision profiles work with HBuilderX, uni-app, Flutter, and Xcode.',
+          'faq.q3': 'Are my .p8 keys, .p12 passwords, or .ipa packages ever uploaded to a third-party server?',
+          'faq.a3': 'No. There is zero backend server. All credentials and IPAs stay strictly on your local disk and connect directly to Apple official API endpoints.',
+          'faq.q4': 'What is the difference between the Microsoft Store and GitHub .exe builds?',
+          'faq.a4': 'Features are identical. The Microsoft Store edition is Microsoft-signed with no SmartScreen warning and auto-updates. GitHub Releases also offers a portable .exe for offline use with SHA-256 verification.',
           'footer.privacy': 'Privacy Policy',
           'footer.eula': 'User Agreement',
           'footer.github': 'GitHub Releases'
         }
       };
     </script>
-    <script src="./i18n.js?v=1.1.1-2"></script>
+    <script src="./i18n.js?v=1.1.2"></script>
   </body>
 </html>
