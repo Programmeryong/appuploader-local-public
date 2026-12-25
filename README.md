@@ -1,6 +1,6 @@
-# AppUploader Local
+# 签匣（AppUploader Local）
 
-> 免费、零环境依赖、本地隐私优先的 Apple 开发者桌面工具（**闭源免费分发 · 非 Apple Inc. 官方产品**）
+> 本地隐私 iOS 证书与上架助手 · 免费、零环境依赖（**闭源免费分发 · 非 Apple Inc. 官方产品**）
 
 - **官方网站**：[https://appPush.lixinyong.com](https://appPush.lixinyong.com)
 - **微软应用商店**：[Microsoft Store（推荐，无 SmartScreen 警告）](https://apps.microsoft.com/detail/9p93d2zx6dpf)
